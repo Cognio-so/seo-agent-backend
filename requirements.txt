@@ -1,0 +1,40 @@
+# Core FastAPI dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+websockets==12.0
+httpx==0.25.2
+
+# Async HTTP client for testing
+aiohttp==3.9.1
+
+# Pydantic for data validation
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# Existing dependencies from agent.py
+langchain
+langchain-groq
+langchain-openai
+langchain-google-genai
+langchain-community
+langgraph
+python-dotenv==1.0.0
+google-search-results==2.4.2
+serpapi==0.1.5
+replicate==0.22.0
+google-api-python-client==2.111.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# Data processing
+pandas==2.1.4
+openpyxl==3.1.2
+unstructured==0.11.0
+
+# Frontend (optional, for testing)
+streamlit==1.29.0
+
+# Additional utilities
+requests==2.31.0
+numpy==1.26.2
